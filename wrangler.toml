@@ -1,0 +1,14 @@
+name = "sacralsol-site"
+main = "worker.js"
+compatibility_date = "2026-03-25"
+workers_dev = false
+
+account_id = "e4265f322e6380ee832b83ad45e3e8c0"
+
+[assets]
+directory = "./public"
+binding = "ASSETS"
+
+[[routes]]
+pattern = "sacralsol.isolated.tech"
+custom_domain = true
